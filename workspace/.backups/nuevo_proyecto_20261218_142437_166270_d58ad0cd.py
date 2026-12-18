@@ -1,0 +1,1 @@
+print('Archivo modificado mediante MCP')
